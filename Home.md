@@ -10,3 +10,6 @@ This wiki contains the detailed steps necessary to setup a K8s cluster on a Clus
  * Power cable
  * Ethernet cable
  * USB to Ethernet adapter (optional)
+
+## Remaining Steps
+I have a rough draft of my steps outlined on my [old wiki](https://k4k.pw/doku.php?id=dkal) (you'll receive an ssl cert warning because I don't have a valid ssl cert). I will be moving this content to this wiki as time permits but I didn't want to leave people without any instructions until I had time to clean it up. This documentation is extremely rough draft and possibly missing steps. Beware.
