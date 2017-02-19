@@ -2,7 +2,7 @@
 ###Docker and Kubernetes on ARM and Linux
 This wiki contains the detailed steps necessary to setup a K8s cluster on a ClusterHAT RaspberryPi cluster.
 
-[Optional Setup Extras](Optional.md)
+[[Optional Setup Extras|Optional.md]]
 
 ## Hardware List
  * 1x Raspberry Pi 2/3
