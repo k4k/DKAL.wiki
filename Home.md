@@ -33,6 +33,14 @@ for Fedora 25. If you're on something else, the steps may differ.
  you edit the script and replace your interface names where indicated.
  * run `sysctl net.ipv4.ip_forward = 1`
 
+We also need to configure configure some fancy firewalld zones for the new PiBridge
+interface to be able to serve dhcp and dns to the cluster. I'll add these bits
+with some screenshots, etc. The gist is that you need to create a zone for the
+bridge, join the bridge to that new zone and permit dns and dhcp on that zone.
+Alternatively, you can enable those services on your default zone. I don't
+recommend this, however, as this is less secure (permitting these services on
+all interfaces. Not great for a laptop).
+
 If you did the above correctly, you should be able to run the pibridge-setup script.
 This script will ensure the bridge for your wired interface is setup and that 
 firewall NAT rules are present to allow the devices connected to the bridge to
